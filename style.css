@@ -1,0 +1,22 @@
+* { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+body { background-color: #1e1e2e; color: #cdd6f4; padding: 20px; display: flex; justify-content: center; }
+.container { max-width: 1200px; width: 100%; }
+header { background: #313244; padding: 20px; border-radius: 8px; margin-bottom: 20px; display: flex; justify-content: space-between; align-items: center; }
+.controls input { width: 50px; margin-right: 15px; padding: 5px; background: #45475a; color: white; border: 1px solid #585b70; }
+.controls button { padding: 8px 15px; background: #89b4fa; border: none; color: #1e1e2e; font-weight: bold; cursor: pointer; border-radius: 4px; }
+.controls button:disabled { background: #585b70; cursor: not-allowed; }
+main { display: flex; gap: 20px; }
+
+/* Grid Visualization */
+.grid-container { display: grid; gap: 5px; background: #313244; padding: 10px; border-radius: 8px; flex-grow: 1; }
+.cell { width: 80px; height: 80px; display: flex; justify-content: center; align-items: center; font-weight: bold; font-size: 1.2rem; border-radius: 4px; transition: background 0.3s; }
+.cell.unknown { background: #6c7086; color: transparent; } /* Gray unvisited */
+.cell.safe { background: #a6e3a1; color: #1e1e2e; } /* Green safe */
+.cell.danger { background: #f38ba8; color: #1e1e2e; } /* Red pit/wumpus */
+.cell.agent { border: 4px solid #f9e2af; box-shadow: inset 0 0 10px rgba(0,0,0,0.5); }
+
+/* Dashboard */
+.dashboard { width: 350px; background: #313244; padding: 20px; border-radius: 8px; display: flex; flex-direction: column; gap: 15px; }
+.metric { display: flex; justify-content: space-between; font-size: 1.1rem; background: #1e1e2e; padding: 10px; border-radius: 4px; }
+.logs { background: #1e1e2e; padding: 10px; border-radius: 4px; height: 300px; overflow-y: auto; font-family: monospace; font-size: 0.9rem; color: #a6adc8; }
+.log-entry { margin-bottom: 5px; border-bottom: 1px solid #313244; padding-bottom: 5px; }

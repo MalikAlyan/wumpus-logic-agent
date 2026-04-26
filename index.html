@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dynamic Wumpus Logic Agent</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Knowledge-Based Wumpus Agent</h1>
+            <div class="controls">
+                <label>Rows: <input type="number" id="rows" value="4" min="3" max="10"></label>
+                <label>Cols: <input type="number" id="cols" value="4" min="3" max="10"></label>
+                <button onclick="startGame()">Initialize Environment</button>
+                <button onclick="stepAgent()" id="stepBtn" disabled>Next Inference Step</button>
+            </div>
+        </header>
+
+        <main>
+            <div class="grid-container" id="grid">
+                </div>
+
+            <aside class="dashboard">
+                <h2>Real-Time Metrics</h2>
+                <div class="metric">
+                    <span>Current Percepts:</span>
+                    <span id="current-percepts">None</span>
+                </div>
+                <div class="metric">
+                    <span>Total Inference Steps:</span>
+                    <span id="inference-steps">0</span>
+                </div>
+                <div class="metric">
+                    <span>Agent Status:</span>
+                    <span id="agent-status">Awaiting Start</span>
+                </div>
+                
+                <h3>Knowledge Base Logs</h3>
+                <div id="kb-logs" class="logs"></div>
+            </aside>
+        </main>
+    </div>
+    <script src="logic.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
